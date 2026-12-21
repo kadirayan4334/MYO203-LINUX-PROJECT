@@ -11,4 +11,4 @@
 
 ## Terminal Kaydı
 
-![Terminal Kaydım](./tty.gif)
+![Terminal Kaydım](https://github.com/kadirayan4334/MYO203-LINUX-PROJECT/blob/main/tty.gif)
