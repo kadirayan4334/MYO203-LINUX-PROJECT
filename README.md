@@ -1,4 +1,4 @@
-# MYO203-LINUX-PROJECT
+![Terminal Kaydı](https://raw.githubusercontent.com/kadirayan4334/MYO203-LINUX-PROJECT/main/tty.gif)# MYO203-LINUX-PROJECT
 
 **İsim Soyisim:** Abdulkadir Ayan
 
