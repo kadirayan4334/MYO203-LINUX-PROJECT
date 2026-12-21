@@ -1,4 +1,4 @@
-# **MYO203-LINUX-PROJECT**MYO203-LINUX-PROJECT
+# **MYO203-LINUX-PROJECT
 
 **İsim Soyisim:** Abdulkadir Ayan
 
